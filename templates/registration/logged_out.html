@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Logged out</h2>
+   
+    <p>You have been logged out. Would you like to <a href="{% url 'login' %}">login again</a>?</p>
+{% endblock content %}
